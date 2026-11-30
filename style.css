@@ -31,7 +31,7 @@ nav
 nav ul 
 {
   display: flex;
-  gap: 40px;  /* растояние между центральными плашками*/
+  gap: 40px;  
   list-style: none;
 	font-family: system-ui;
 	font-size: 18px;
@@ -44,8 +44,8 @@ nav a
 {
   text-decoration: none;
   color: #111;
-  font-size: 13px;   /* размер центральных плашек */
-  font-weight: 700;  /* жирность центральных плашек */
+  font-size: 13px; 
+  font-weight: 700;  
   text-transform: uppercase;
 }
 nav a::after 
@@ -92,7 +92,8 @@ nav a::after
   height: 18px;
   display: block;
 }
-block-1 {
+block-1 
+{
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -105,21 +106,24 @@ block-1 {
   font-size: 25px;
   font-weight: 900;
 }
-.content {
+.content 
+{
   flex: 1;
   max-width: 450px;
   text-align: left;
   padding-left: 80px;   
 }
-.content .title {
+.content .title 
+{
   margin-bottom: 20px;  
 }
 
-.content .price {
+.content .price 
+{
   margin-bottom: 20px;
   font-size: 18px;
   font-weight: 900;
-   color: #6b6b6b;
+  color: #6b6b6b;
 }
 
 .welcome-shop 
@@ -132,7 +136,8 @@ block-1 {
   color: rgb(255, 199, 94);
 }
 
-.content-image {
+.content-image 
+{
   flex: 1;
   display: flex;
   justify-content: center;
@@ -145,4 +150,59 @@ block-1 {
   width: 500px;
   height: 500px;
   display: block;
+}
+
+.container 
+{
+  margin: 0 auto;
+  max-width: 1150px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 120px; 
+}
+.box 
+{
+  background-color: #F5F5F5;
+  min-height: 200px; 
+}
+.tallbox 
+{
+  height: 1fr;
+  grid-row: span 2;
+}
+.fl 
+{
+  display: flex;
+  gap: 20px;
+}
+.text 
+{
+  margin: auto;
+  width: 30%;
+  font-size: 10px;
+  font-family: system-ui;
+}
+.text p 
+{
+  width: 30%;
+  font-family: system-ui;
+  font-size: 18px;
+  font-weight: 600;
+  color: #636166;
+  margin-top: 15px;
+}
+.image img 
+{
+  display: block;
+  max-width: 100%;
+  width: 220px;
+  height: 220px;
+  padding: 20px;
+  margin-top: 30px;
+}
+.image_center img 
+{
+  height: 550px;
+  width: 350px;
 }
