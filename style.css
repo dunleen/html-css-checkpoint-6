@@ -208,3 +208,100 @@ block-1
 }
 
 
+.block3 
+{
+  max-width: 1150px;
+  margin: 120px auto;
+  display: grid;
+  grid-template-columns: 1fr 2.2fr;
+  gap: 50px;
+  align-items: start;
+  font-family: system-ui;
+  border: 1px solid #e5e5e5;
+  padding: 50px;
+}
+
+.textblock3 
+{
+  padding-top: 60px;
+}
+
+.textblock3 h2 
+{
+  font-size: 50px;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 24px;
+}
+
+.textblock3 p 
+{
+  font-size: 17px;
+  color: #535353;
+  margin-bottom: 35px;
+}
+
+.btn-block3 
+{
+  background-color: #ffca57;
+  color: #fff;
+  border: none;
+  padding: 25px 32px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.productblock3 
+{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.imagee 
+{
+  background-color: #f5f5f5;
+  padding: 30px;
+  margin-bottom: 18px;
+}
+
+.imagee img 
+{
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+}
+
+.infablock3 
+{
+  display: flex;
+  justify-content: space-between;
+}
+
+.infablock3 .text 
+{
+  width: auto;
+  margin: 0;
+}
+
+.infablock3 .text h3 
+{
+  font-size: 14px;
+  font-weight: 700;
+  color: #111;
+}
+
+.infablock3 .text p 
+{
+  font-size: 18px;
+  font-weight: 700;
+  color: #777;
+}
+
+.heart 
+{
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
